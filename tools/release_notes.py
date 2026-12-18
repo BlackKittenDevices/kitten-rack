@@ -5,6 +5,7 @@ import os
 
 v = os.environ.get("V", "X.Y.Z")
 print(f"""**New in 1.5 · Nuevo en 1.5**
+- **1.5.1: newer FM-1s / FM-1 nuevos:** knows the UC25HQ80 flash of the FM-1s sold since late 2026 (patches saved, updates work); not yet tested on such a unit. Reconoce el chip UC25HQ80 de los FM-1 vendidos desde fines de 2026 (se guardan los patches y andan las actualizaciones); todavía sin probar en una de esas unidades.
 - **VCO Chord:** five oscillators playing a chord (7 chords, 16 inversions, 7 waves, detune), a built-in arpeggiator and an 8-bit mode, after VCO Chord 2.0 and HAGIWO's chord VCO. Cinco osciladores que tocan un acorde, con arpegiador y modo 8 bits, homenaje al VCO Chord 2.0 y al VCO de acordes de HAGIWO.
 - **New screen look / Pantalla nueva:** knobs on a faceplate, the last turned large, envelopes with their curve; menu and SONG on the same plate. Perillas en un panel, la última que tocaste en grande, las envolventes con su curva; el menú y SONG en el mismo panel.
 - **Visuals / Visuales:** MENU > PANEL > VISUAL (AUTO or one scene / o una escena fija) and VISUAL SCOPE (the scope over the scenes / el osciloscopio encima).

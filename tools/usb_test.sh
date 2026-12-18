@@ -16,6 +16,7 @@ $CC $W $U -DFELUCCA_CDC=0 -DFELUCCA_OTA=1 -o build/usb_test firmware/test/usb_te
 $CC $W $U -DFELUCCA_CDC=1 -o build/usb_test_cdc firmware/test/usb_test.c
 $CC $W -DFELUCCA_UAC=0 -DFELUCCA_CDC=0 -o build/usb_test_midi firmware/test/usb_test.c
 fail=0
+$CC $W -o build/flash_id_test firmware/test/flash_id_test.c && build/flash_id_test || fail=1
 build/usb_test || fail=1
 echo "with the CDC console:"
 build/usb_test_cdc || fail=1

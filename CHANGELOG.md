@@ -2,6 +2,11 @@
 
 Kitten Rack's versions. Each release on GitHub has an installer, the `.fwsc` and the offline editor. The history of Matryoshka, which Kitten Rack starts from, is in [docs/CHANGELOG-matryoshka.md](docs/CHANGELOG-matryoshka.md).
 
+## 1.5.1 — 2026-12-17
+
+- **Newer FM-1s:** the FM-1s sold since late 2026 (mostly on AliExpress) carry another flash chip, the **UC25HQ80** (JEDEC id `0xB36014`) instead of the Puya P25Q80 (`0x856014`). Kitten Rack only knew the first one: on a newer unit patches stayed in RAM and updates were not staged ("NO FLASH ID: NO UPDATES"). Now it knows both (`firmware/hal/fm1_flash_id.h`), as SLOOP 2.8.5 and Kitten Synths fix-21; any other chip is still left alone. Both chips are the same size and take the same commands, so nothing else changes.
+- Not yet tested on a unit with the new chip.
+
 ## 1.5.0 — 2026-11-15
 
 (Tested on the FM-1 as 1.5.0-rc3.) Everything in the three test versions below: the **VCO Chord**, the **Seq 960 with 16 steps and ratchets**, the **new screen look** (knobs on a faceplate, envelope curves, menu and SONG on the plate) and the **visuals settings** (VISUAL, VISUAL SCOPE).

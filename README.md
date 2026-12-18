@@ -104,6 +104,8 @@ On the first boot Kitten Rack writes its 33 factory patches. To go back to anoth
 
 > Kitten Rack keeps Felucca's USB update, so you can always install another firmware. Installing custom firmware is at your own risk.
 
+> **Newer FM-1s (UC25HQ80 flash):** from 1.5.1 Kitten Rack also knows the FM-1s sold since late 2026, which carry a different flash chip; without it patches are not saved and the FM-1 shows "NO FLASH ID: NO UPDATES". Not yet tested on such a unit: if you have one, let us know how it goes.
+
 ## Credits and license
 
 Kitten Rack starts from [Matryoshka](https://github.com/glvno/matryoshka) by michael glaviano (1.5.1), which comes from [Modular-1](https://github.com/WiggisModular/Modular-1) by WiggisModular, and uses the hardware layer and the update loader of [Felucca](https://github.com/hugelton/Felucca) by Leo Kuroshita / Hügelton Instruments. Inspered in the software VCV RACK. The VCF Muug comes from [FMini-1](https://github.com/ruppert/fmini-1) by Guilherme Ruppert. The VCO Chord recreates [VCO Chord 2.0](https://github.com/BlackKittenDevices/VCO-Chord-2.0) by Black Kitten Devices, after the [chord VCO by HAGIWO](https://note.com/solder_state/n/n681d2e07e324).

@@ -30,6 +30,8 @@ This document covers everything the firmware has: how to install it, how the FM-
 2. You need **Python 3.8 or newer** (python.org or the Microsoft Store). Nothing else on Windows.
 3. **Back up** the patches and songs of the firmware you have now (Kitten Synths: with its editor). Kitten Rack uses its own bank, so what another firmware stored may be lost.
 4. Plug in the FM-1 with a USB data cable and close every program that uses MIDI (web editors, DAWs).
+Both kinds of FM-1 work: the first ones (Puya P25Q80 flash) and those sold since late 2026 (UC25HQ80 flash, from 1.5.1). If the FM-1 shows "NO FLASH ID: NO UPDATES" at boot, it has a flash chip Kitten Rack does not know: patches are not saved; please open an issue.
+
 5. Double click **`KittenRack.pyw`**. The window has:
 
 | Button | What it does |
